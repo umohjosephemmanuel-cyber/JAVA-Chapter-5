@@ -1,0 +1,95 @@
+5.5:
+
+INITIALIZATION: Set the loop control to a starting point.
+
+CONDITION: A condition that determines weather a loop should continue running.
+
+INCREMENT: The increase or decrease to make the control FALSE.
+
+BODY OF THE LOOP: The set of statement that execute repeatedly.
+
+
+5.6:
+
+FOR LOOP: It combines initialization, condition, and update in one line.
+
+WHILE LOOP: It only has the condition in its header: Initialization and update are separate.
+
+
+5.7:
+
+The do while: Because it ensures that the code only runs once.
+
+5.8:
+BREAK: It terminates the loop entirely, control moves outside the loop.
+CONTINUE: Skips the remaining code in the current iteration and continue with the next iteration.
+
+5.9:
+(a): Incorrect use of assignment (=).
+(b): if (value < 0) {
+	System.out.println("Negetive");
+       } else if(value == 0) {
+	System.out.println("0");
+	}
+
+(c): for(int i=19; i>=1; i-=2) {
+	System.out.println(count);
+	}
+
+(d): int counter = 2;
+	do {
+	System.out.println(counter);
+	counter+=2;
+	} while(count <= 50);
+
+
+5.10:
+(a): It prints a row of 4 Astericks (****), TWICE.
+(b): It prints 5 (#####) on the next line TWICE.
+
+
+5.13: The sum up to 100 is safe and equals 5050.
+
+The product (factorial) grows too fast and will overflow a long type after about 𝑛=20.
+
+
+
+5.19:
+Given i=2, j=3, k=2, m=2:
+
+a) i == 2 → true
+
+b) j == 5 → false
+
+c) (i >= 0) && (j <= 3) → true
+
+d) (m <= 100) & (k <= m) → true
+
+e) (j >= i) || (k != m) → true
+
+f) (k + i < j) | (4 - j >= k) → false
+
+g) !(k > j) → true.
+
+
+
+
+5.26:
+Exercise 5.26: Replace break with a flag variable or sentinel condition in the loop continuation test. Replace continue with conditional execution of the loop body.
+
+
+
+
+
+5.30
+public void setState(String stateCode) {
+    if (stateCode.equals("CT") || stateCode.equals("MA") || stateCode.equals("ME") ||
+        stateCode.equals("NH") || stateCode.equals("NJ") || stateCode.equals("NY") ||
+        stateCode.equals("PA") || stateCode.equals("VT")) {
+        this.state = stateCode;
+    } else {
+        System.out.println("Error: Invalid state code.");
+    }
+}
+
+
